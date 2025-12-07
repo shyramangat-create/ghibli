@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Ghibli Movies</title>
+    
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="transparent z-depth-0">
+        <div class="nav-wrapper">
+            <a href="index.html" class="brand-logo left">
+                <img src="images/videos/images-removebg-preview.png" alt="Studio Ghibli" class="logo-img">
+            </a>
+            <ul id="nav-mobile" class="right hide-on-med-and-down">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="characters.html">Characters</a></li>
+                <li><a href="music.html">Music</a></li>
+                <li><a href="art.html">Art & Animation</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="awards.html">Awards</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="#" data-target="mobile-nav" class="sidenav-trigger right"><i class="material-icons">menu</i></a>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <ul class="sidenav" id="mobile-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="characters.html">Characters</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="art.html">Art & Animation</a></li>
+        <li><a href="places.html">Places</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="awards.html">Awards</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <!-- Falling Stickers Background -->
+    <div class="ghibli-stickers">
+        <div class="sticker totoro-sticker">🐱</div>
+        <div class="sticker calcifer-sticker">🔥</div>
+        <div class="sticker sticker-3">⭐</div>
+        <div class="sticker sticker-4">🌿</div>
+        <div class="sticker sticker-5">✨</div>
+        <div class="sticker sticker-6">🐉</div>
+        <div class="sticker sticker-7">🌸</div>
+        <div class="sticker sticker-8">🦋</div>
+    </div>
+
+    <!-- Border Stickers -->
+    <div class="border-stickers">
+        <div class="border-sticker border-top-left">⭐</div>
+        <div class="border-sticker border-top-right">✨</div>
+        <div class="border-sticker border-bottom-left">🌿</div>
+        <div class="border-sticker border-bottom-right">🌸</div>
+    </div>
+
+    <!-- Movies Section -->
+    <section class="page-section" style="background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, var(--light-blue) 50%, var(--teal-green) 100%); padding-top: 120px;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Studio Ghibli Movies</h2>
+            </div>
+
+            <div class="movies-grid">
+                <a href="movie-detail.html?movie=spirited-away" class="movie-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlHZe1ihDN31TSFeWiGKVOE8uI5KT6oxt11CbZ41xCfDSd9aGUh8AcDbY8ptGXk3pwJCyE&s=10" alt="Spirited Away" class="movie-poster">
+                    <div class="movie-title">Spirited Away</div>
+                </a>
+
+                <a href="movie-detail.html?movie=totoro" class="movie-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjVu4u4fIpBJ-NVbF2L_jh7QDp40U-RBi_FouXBBa4a5-kfoR9iRqqcR0CyQIbLk7_phQy&s=10" alt="My Neighbor Totoro" class="movie-poster">
+                    <div class="movie-title">My Neighbor Totoro</div>
+                </a>
+
+                <a href="movie-detail.html?movie=howl" class="movie-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkYTnLDysHKdQWXH2yiK6ExRrWW6RJv4bwPXfnPY9wD9CtHfLMJRze6AU1E5BSeYVhSmvV&s=10" alt="Howl's Moving Castle" class="movie-poster">
+                    <div class="movie-title">Howl's Moving Castle</div>
+                </a>
+
+                <a href="movie-detail.html?movie=mononoke" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGIzY2IzODQtNThmMi00ZDE4LWI5YzAtNzNlZTM1ZjYyYjUyXkEyXkFqcGdeQXVyODEzNjM5OTQ@._V1_.jpg" alt="Princess Mononoke" class="movie-poster">
+                    <div class="movie-title">Princess Mononoke</div>
+                </a>
+
+                <a href="movie-detail.html?movie=kiki" class="movie-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfJX73G2Urec0kIRo384G-5dkTZtQ-O-OHDgBxUk8sBuTo6q9Q2iqY7V8gcZX0Om2SyIgwtQ&s=10" alt="Kiki's Delivery Service" class="movie-poster">
+                    <div class="movie-title">Kiki's Delivery Service</div>
+                </a>
+
+                <a href="movie-detail.html?movie=castle-sky" class="movie-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFPRl7gNAmf-t8bFxoJm1KjLksf8xu6A-f4tRrsfFJ8XSNlQCJU8oVmkSOxAotjKMo34aUsQ&s=10" class="movie-poster">
+                    <div class="movie-title">Castle in the Sky</div>
+                </a>
+
+                <a href="movie-detail.html?movie=ponyo" class="movie-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQN-oUhjBSSJ2Ey9YqDrhXeg_fSPMe4tEviW53oaXPtdPNLcca1AhUu3dhW0_sfteGEgSZcg&s=10" alt="Ponyo" class="movie-poster">
+                    <div class="movie-title">Ponyo</div>
+                </a>
+
+                <a href="movie-detail.html?movie=wind-rises" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTU4NDg0MzkzNV5BMl5BanBnXkFtZTgwODA3Mzc1MDE@._V1_.jpg" alt="The Wind Rises" class="movie-poster">
+                    <div class="movie-title">The Wind Rises</div>
+                </a>
+
+                <a href="movie-detail.html?movie=nausicaa" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZTI3NmJmYTQtNDg4NS00M2VlLTgzZDctZTIyNDFkNjM3NGY1XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Nausicaä of the Valley of the Wind" class="movie-poster">
+                    <div class="movie-title">Nausicaä of the Valley of the Wind</div>
+                </a>
+
+                <a href="movie-detail.html?movie=grave-fireflies" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZmY2NjUzNDQtNTgxNC00M2Q4LTljOWQtMjNjNDBjNWUxNmJlXkEyXkFqcGdeQXVyNTA4NzY1MzY@._V1_.jpg" alt="Grave of the Fireflies" class="movie-poster">
+                    <div class="movie-title">Grave of the Fireflies</div>
+                </a>
+
+                <a href="movie-detail.html?movie=only-yesterday" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNDE5YmMxYjEtZjNjNC00NjM2LWE2ZjctOTU5NDMxYzE4MDc1XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Only Yesterday" class="movie-poster">
+                    <div class="movie-title">Only Yesterday</div>
+                </a>
+
+                <a href="movie-detail.html?movie=porco-rosso" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZThjZjQ0YzAtYmQ5MC00YjY5LWEyNDYtMWYyYjI2MGNkYzE3XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Porco Rosso" class="movie-poster">
+                    <div class="movie-title">Porco Rosso</div>
+                </a>
+
+                <a href="movie-detail.html?movie=ocean-waves" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZjY5YjU3N2QtYzQ5ZC00NzFmLWEwYzctNzY5NTQ5M2Q5MTUzXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Ocean Waves" class="movie-poster">
+                    <div class="movie-title">Ocean Waves</div>
+                </a>
+
+                <a href="movie-detail.html?movie=pom-poko" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNTkzODA4ODAtYjM5Mi00YmY3LThkMTctZGJmNzE4N2I1NDRjXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Pom Poko" class="movie-poster">
+                    <div class="movie-title">Pom Poko</div>
+                </a>
+
+                <a href="movie-detail.html?movie=whisper-heart" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZGNlMjNhYjItYzJhYS00NTFjLWIwYzktY2UzMThmNjNhY2Q2XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Whisper of the Heart" class="movie-poster">
+                    <div class="movie-title">Whisper of the Heart</div>
+                </a>
+
+                <a href="movie-detail.html?movie=yamadas" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZjE0ODk2MjktMjI3Mi00ZmUxLWI3ZDMtODRjY2ExOTUxODQxXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="My Neighbors the Yamadas" class="movie-poster">
+                    <div class="movie-title">My Neighbors the Yamadas</div>
+                </a>
+
+                <a href="movie-detail.html?movie=cat-returns" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMjE3NzY5ODQwMV5BMl5BanBnXkFtZTcwNzY1NzcxNw@@._V1_.jpg" alt="The Cat Returns" class="movie-poster">
+                    <div class="movie-title">The Cat Returns</div>
+                </a>
+
+                <a href="movie-detail.html?movie=tales-earthsea" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTY1NzU3MzY5OV5BMl5BanBnXkFtZTcwOTc1MjE1MQ@@._V1_.jpg" alt="Tales from Earthsea" class="movie-poster">
+                    <div class="movie-title">Tales from Earthsea</div>
+                </a>
+
+                <a href="movie-detail.html?movie=arrietty" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMjE0ODk2Njg2M15BMl5BanBnXkFtZTcwNzQ5Mjc3NQ@@._V1_.jpg" alt="Arrietty" class="movie-poster">
+                    <div class="movie-title">Arrietty</div>
+                </a>
+
+                <a href="movie-detail.html?movie=poppy-hill" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTY5NjMzODcxNl5BMl5BanBnXkFtZTcwNTMxNTg3NQ@@._V1_.jpg" alt="From Up on Poppy Hill" class="movie-poster">
+                    <div class="movie-title">From Up on Poppy Hill</div>
+                </a>
+
+                <a href="movie-detail.html?movie=kaguya" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNThiMDc1YjUtODgzNS00OWY1LWIyMDEtZGI2NzM3ZDQ2NzI3XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="The Tale of the Princess Kaguya" class="movie-poster">
+                    <div class="movie-title">The Tale of the Princess Kaguya</div>
+                </a>
+
+                <a href="movie-detail.html?movie=marnie" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTUxOTQ0MTk4OV5BMl5BanBnXkFtZTgwMjI3NzU5MjE@._V1_.jpg" alt="When Marnie Was There" class="movie-poster">
+                    <div class="movie-title">When Marnie Was There</div>
+                </a>
+
+                <a href="movie-detail.html?movie=boy-heron" class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZjZkNThjNTMtOGU0Ni00ZDliLThmNGUtZmY5ZjE3M2M1MGRmXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_.jpg" alt="The Boy and the Heron" class="movie-poster">
+                    <div class="movie-title">The Boy and the Heron</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movie Modal - Netflix Style -->
+    <div id="movie-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 id="movie-modal-title"></h4>
+                <p id="movie-modal-description"></p>
+            </div>
+            <div class="modal-video-container">
+                <iframe id="movie-modal-video" class="modal-video" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="modal-footer">
+                <a href="#!" class="modal-close waves-effect waves-light btn" style="background-color: #e50914;">Close</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Studio Ghibli Website. All rights reserved.</p>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Materialize JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+

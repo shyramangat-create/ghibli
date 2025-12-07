@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Ghibli Characters</title>
+    
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="transparent z-depth-0">
+        <div class="nav-wrapper">
+            <a href="index.html" class="brand-logo left">
+                <img src="https://upload.wikimedia.org/wikipedia/en/c/ca/Studio_Ghibli_logo.svg" alt="Studio Ghibli" class="logo-img">
+            </a>
+            <ul id="nav-mobile" class="right hide-on-med-and-down">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="characters.html">Characters</a></li>
+                <li><a href="music.html">Music</a></li>
+                <li><a href="art.html">Art & Animation</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="fan.html">Fan</a></li>
+                <li><a href="awards.html">Awards</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="#" data-target="mobile-nav" class="sidenav-trigger right"><i class="material-icons">menu</i></a>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <ul class="sidenav" id="mobile-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="movies.html">Movies</a></li>
+        <li><a href="characters.html">Characters</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="art.html">Art & Animation</a></li>
+        <li><a href="places.html">Places</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="awards.html">Awards</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <!-- Falling Stickers Background -->
+    <div class="ghibli-stickers">
+        <div class="sticker totoro-sticker">🐱</div>
+        <div class="sticker calcifer-sticker">🔥</div>
+        <div class="sticker sticker-3">⭐</div>
+        <div class="sticker sticker-4">🌿</div>
+        <div class="sticker sticker-5">✨</div>
+        <div class="sticker sticker-6">🐉</div>
+        <div class="sticker sticker-7">🌸</div>
+        <div class="sticker sticker-8">🦋</div>
+    </div>
+
+    <!-- Border Stickers -->
+    <div class="border-stickers">
+        <div class="border-sticker border-top-left">⭐</div>
+        <div class="border-sticker border-top-right">✨</div>
+        <div class="border-sticker border-bottom-left">🌿</div>
+        <div class="border-sticker border-bottom-right">🌸</div>
+    </div>
+
+    <!-- Characters Section -->
+    <section class="page-section" style="background: linear-gradient(135deg, var(--light-blue) 0%, var(--teal-green) 100%); padding-top: 120px;">
+        <div class="container">
+            <div class="section-header">
+                <h2 style="color: white;">Studio Ghibli Characters</h2>
+            </div>
+
+            <!-- Movie Posters Grid -->
+            <div class="characters-movies-grid" id="movies-grid">
+                <div class="character-movie-card" data-movie="spirited-away">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlHZe1ihDN31TSFeWiGKVOE8uI5KT6oxt11CbZ41xCfDSd9aGUh8AcDbY8ptGXk3pwJCyE&s=10" alt="Spirited Away" class="character-movie-poster">
+                    <div class="character-movie-title">Spirited Away (2001) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="totoro">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjVu4u4fIpBJ-NVbF2L_jh7QDp40U-RBi_FouXBBa4a5-kfoR9iRqqcR0CyQIbLk7_phQy&s=10" alt="My Neighbor Totoro" class="character-movie-poster">
+                    <div class="character-movie-title">My Neighbor Totoro (1988) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="howl">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkYTnLDysHKdQWXH2yiK6ExRrWW6RJv4bwPXfnPY9wD9CtHfLMJRze6AU1E5BSeYVhSmvV&s=10" alt="Howl's Moving Castle" class="character-movie-poster">
+                    <div class="character-movie-title">Howl's Moving Castle (2004) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="mononoke">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGIzY2IzODQtNThmMi00ZDE4LWI5YzAtNzNlZTM1ZjYyYjUyXkEyXkFqcGdeQXVyODEzNjM5OTQ@._V1_.jpg" alt="Princess Mononoke" class="character-movie-poster">
+                    <div class="character-movie-title">Princess Mononoke (1997) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="kiki">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfJX73G2Urec0kIRo384G-5dkTZtQ-O-OHDgBxUk8sBuTo6q9Q2iqY7V8gcZX0Om2SyIgwtQ&s=10" alt="Kiki's Delivery Service" class="character-movie-poster">
+                    <div class="character-movie-title">Kiki's Delivery Service (1989) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="ponyo">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQN-oUhjBSSJ2Ey9YqDrhXeg_fSPMe4tEviW53oaXPtdPNLcca1AhUu3dhW0_sfteGEgSZcg&s=10" alt="Ponyo" class="character-movie-poster">
+                    <div class="character-movie-title">Ponyo (2008) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="nausicaa">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZTI3NmJmYTQtNDg4NS00M2VlLTgzZDctZTIyNDFkNjM3NGY1XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Nausicaä of the Valley of the Wind" class="character-movie-poster">
+                    <div class="character-movie-title">Nausicaä of the Valley of the Wind (1984) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="castle-sky">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNTg3NjcxYzktY2Y3YS00YzllLWFkZTUtYzQ3NzQwOWJiMGVjXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg" alt="Castle in the Sky" class="character-movie-poster">
+                    <div class="character-movie-title">Castle in the Sky (1986) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="grave-fireflies">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZmY2NjUzNDQtNTgxNC00M2Q4LTljOWQtMjNjNDBjNWUxNmJlXkEyXkFqcGdeQXVyNTA4NzY1MzY@._V1_.jpg" alt="Grave of the Fireflies" class="character-movie-poster">
+                    <div class="character-movie-title">Grave of the Fireflies (1988) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="only-yesterday">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNDE5YmMxYjEtZjNjNC00NjM2LWE2ZjctOTU5NDMxYzE4MDc1XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Only Yesterday" class="character-movie-poster">
+                    <div class="character-movie-title">Only Yesterday (1991) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="porco-rosso">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZThjZjQ0YzAtYmQ5MC00YjY5LWEyNDYtMWYyYjI2MGNkYzE3XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Porco Rosso" class="character-movie-poster">
+                    <div class="character-movie-title">Porco Rosso (1992) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="ocean-waves">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZjY5YjU3N2QtYzQ5ZC00NzFmLWEwYzctNzY5NTQ5M2Q5MTUzXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Ocean Waves" class="character-movie-poster">
+                    <div class="character-movie-title">Ocean Waves (1993) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="pom-poko">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNTkzODA4ODAtYjM5Mi00YmY3LThkMTctZGJmNzE4N2I1NDRjXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Pom Poko" class="character-movie-poster">
+                    <div class="character-movie-title">Pom Poko (1994) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="whisper-heart">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZGNlMjNhYjItYzJhYS00NTFjLWIwYzktY2UzMThmNjNhY2Q2XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="Whisper of the Heart" class="character-movie-poster">
+                    <div class="character-movie-title">Whisper of the Heart (1995) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="yamadas">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZjE0ODk2MjktMjI3Mi00ZmUxLWI3ZDMtODRjY2ExOTUxODQxXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="My Neighbors the Yamadas" class="character-movie-poster">
+                    <div class="character-movie-title">My Neighbors the Yamadas (1999) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="cat-returns">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMjE3NzY5ODQwMV5BMl5BanBnXkFtZTcwNzY1NzcxNw@@._V1_.jpg" alt="The Cat Returns" class="character-movie-poster">
+                    <div class="character-movie-title">The Cat Returns (2002) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="tales-earthsea">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTY1NzU3MzY5OV5BMl5BanBnXkFtZTcwOTc1MjE1MQ@@._V1_.jpg" alt="Tales from Earthsea" class="character-movie-poster">
+                    <div class="character-movie-title">Tales from Earthsea (2006) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="arrietty">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMjE0ODk2Njg2M15BMl5BanBnXkFtZTcwNzQ5Mjc3NQ@@._V1_.jpg" alt="Arrietty" class="character-movie-poster">
+                    <div class="character-movie-title">Arrietty (2010) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="poppy-hill">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTY5NjMzODcxNl5BMl5BanBnXkFtZTcwNTMxNTg3NQ@@._V1_.jpg" alt="From Up on Poppy Hill" class="character-movie-poster">
+                    <div class="character-movie-title">From Up on Poppy Hill (2011) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="wind-rises">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTU4NDg0MzkzNV5BMl5BanBnXkFtZTgwODA3Mzc1MDE@._V1_.jpg" alt="The Wind Rises" class="character-movie-poster">
+                    <div class="character-movie-title">The Wind Rises (2013) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="kaguya">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNThiMDc1YjUtODgzNS00OWY1LWIyMDEtZGI2NzM3ZDQ2NzI3XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_.jpg" alt="The Tale of the Princess Kaguya" class="character-movie-poster">
+                    <div class="character-movie-title">The Tale of the Princess Kaguya (2013) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="marnie">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTUxOTQ0MTk4OV5BMl5BanBnXkFtZTgwMjI3NzU5MjE@._V1_.jpg" alt="When Marnie Was There" class="character-movie-poster">
+                    <div class="character-movie-title">When Marnie Was There (2014) characters</div>
+                </div>
+
+                <div class="character-movie-card" data-movie="boy-heron">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZjZkNThjNTMtOGU0Ni00ZDliLThmNGUtZmY5ZjE3M2M1MGRmXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_.jpg" alt="The Boy and the Heron" class="character-movie-poster">
+                    <div class="character-movie-title">The Boy and the Heron (2023) characters</div>
+                </div>
+            </div>
+
+            <!-- Characters Display Section (hidden by default) -->
+            <div id="characters-display" style="display: none;">
+                <div class="section-header">
+                    <h2 style="color: white;" id="characters-movie-title"></h2>
+                </div>
+                <div class="characters-grid" id="characters-list"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h5>Studio Ghibli</h5>
+            <p>Explore the magical world of animation</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="movies.html">Movies</a>
+                <a href="characters.html">Characters</a>
+                <a href="music.html">Music</a>
+                <a href="art.html">Art</a>
+                <a href="places.html">Places</a>
+                <a href="news.html">News</a>
+                <a href="awards.html">Awards</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Studio Ghibli Website. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Materialize JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+
